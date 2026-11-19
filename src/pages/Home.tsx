@@ -104,7 +104,7 @@ const Home = () => {
         <div  style={{  paddingTop: '10px' ,alignItems:'center', display: 'flex'}}>
           <p style={{ alignItems:'center', color: 'grey' }}>Free forever. No Startup Costs. Takes 60 seconds</p>
         </div>
-        
+
         <chakra.div
           px={{ base: 5, md: 4, lg: "10%" }}
           className='box-container'
@@ -488,7 +488,7 @@ const Home = () => {
               </NavLink>
             </div>
             <div style={{ display: 'flex', marginTop: '100px', color: 'grey',  alignItems: 'center',gap: '16px', width: '100%'}}>
-              <NavLink style={{ textDecoration: 'none', color: 'white', cursor: 'pointer' }} to=''>
+              <NavLink style={{ textDecoration: 'none', color: 'white', cursor: 'pointer' }} to='/privacy-policy'>
                 <h3>Privacy Policy</h3>
               </NavLink>
               <NavLink style={{ textDecoration: 'none', color: 'white', cursor: 'pointer'  }} to=''>

@@ -49,44 +49,47 @@ const PrivacyPolicy = () => {
           </VStack>
 
           <VStack align='start' gap={3}>
-            <Heading size='lg'>How We Use It</Heading>
+            <Heading size='lg'>Cookies and Analytics</Heading>
             <Text>
-
+              We use essential cookies to keep you logged in.
+              You can control cookies in your browser settings.
             </Text>
           </VStack>
 
           <VStack align='start' gap={3}>
-            <Heading size='lg'>How We Use It</Heading>
+            <Heading size='lg'>Data Security</Heading>
             <Text>
-
+              We use encryption and secure hosting.
+              We follow industry best practices to
+              protect your data
             </Text>
           </VStack>
 
           <VStack align='start' gap={3}>
-            <Heading size='lg'>How We Use It</Heading>
+            <Heading size='lg'>Data Retention</Heading>
             <Text>
-
+              We keep your data while your account is active.
+              Once any account is deleted, the data is deleted unless
+              it is retained for legal reasons
             </Text>
           </VStack>
 
           <VStack align='start' gap={3}>
-            <Heading size='lg'>How We Use It</Heading>
+            <Heading size='lg'>Changes</Heading>
             <Text>
-
+              These policies may be subject to change
+              and all customers will be notified via email
+              or in-app notices
             </Text>
           </VStack>
 
           <VStack align='start' gap={3}>
-            <Heading size='lg'>How We Use It</Heading>
+            <Heading size='lg'>Contact</Heading>
             <Text>
-
-            </Text>
-          </VStack>
-
-          <VStack align='start' gap={3}>
-            <Heading size='lg'>How We Use It</Heading>
-            <Text>
-
+              Questions about your privacy?{' '}
+              <Link color='brand.500' href='mailto:privacy@ohan.app'>
+                privacy@ohan.app
+              </Link>
             </Text>
           </VStack>
         </VStack>
@@ -94,3 +97,5 @@ const PrivacyPolicy = () => {
     </>
   )
 }
+
+export default PrivacyPolicy

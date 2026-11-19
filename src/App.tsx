@@ -10,6 +10,7 @@ import ContactUs from './pages/ContactUs.jsx';
 import AboutUs from './pages/AboutUs.jsx';
 import SignIn from './pages/SignIn.jsx';
 import LoginPage from './pages/LoginPage.tsx';
+import PrivacyPolicy from '@/pages/PrivacyPolicy.tsx';
 import { AppLoader } from './components/AppLoader.tsx';
 import { GridBackground } from './components/GridBackground.tsx';
 import { Box } from '@chakra-ui/react';
@@ -54,6 +55,7 @@ const App = () => {
                   <Route path="log-in" element={<LoginPage/>}/>
                   <Route path="sign-up" element={<LoginPage/>}/>
                   <Route path="payment-callbakc" element={<PaymentCallback/>}/>
+                  <Route path="privacy-policy" element={<PrivacyPolicy/>}/>
                 </Routes>
               </Router>
             </div>
