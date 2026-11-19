@@ -15,6 +15,7 @@ import AnimeGrid from '@/animeanimations/AnimeGrid.jsx';
 import Effect from '@/animeanimations/Effect.jsx';
 import { MainBody } from '@/components/MainBody.tsx'
 import { TextField } from '@/components/MyChakra.tsx'
+import PayButton from '@/components/PayButton.tsx'
 import { chakra } from '@chakra-ui/react'
 import './Home.css';
 
@@ -103,7 +104,7 @@ const Home = () => {
         <div  style={{  paddingTop: '10px' ,alignItems:'center', display: 'flex'}}>
           <p style={{ alignItems:'center', color: 'grey' }}>Free forever. No Startup Costs. Takes 60 seconds</p>
         </div>
-
+        
         <chakra.div
           px={{ base: 5, md: 4, lg: "10%" }}
           className='box-container'

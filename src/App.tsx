@@ -2,6 +2,7 @@
 import './App.css';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import  Navbar  from './components/Navbar.jsx';
+import ScrollToTop from '@/components/ScrollToTop.tsx'
 import Menu from './components/Menu.jsx';
 import { useState, useEffect, Dispatch, SetStateAction } from 'react';
 import Home from './pages/Home.jsx';
@@ -20,8 +21,15 @@ const App = () => {
   const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {
-    const timer = setTimeout(() => setIsLoading(false), 5000)
-    return () => clearTimeout(timer)
+
+    const timer = setTimeout(() => {
+      setIsLoading(false),
+      5000
+    })
+
+    return () => {
+      clearTimeout(timer)
+    }
   }, [])
 
   return (
@@ -37,6 +45,7 @@ const App = () => {
               <Router>
                 <Navbar clicked={clicked} isClicked={isClicked}/>
                 { clicked ? <Menu/> : null }
+                <ScrollToTop/>
                 <Routes>
                   <Route path="" element={<Home/>}/>
                   <Route path="contact-us" element={<ContactUs/>}/>
