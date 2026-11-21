@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { Button } from '@chakra-ui/react';
 import { toaster } from '@/components/ui/toaster.tsx'
 
-const PayButton = ({ amount, label } : {amount: number, label: string}) => {
+const PayButton = ({ amount, label } : { amount: number, label: string }) => {
   const [loading, setLoading] = useState(false)
   const token = localStorage.getItem('token')
 

@@ -6,7 +6,7 @@ import {
   Text,
   VStack,
   Link,
-  List
+  List,
 } from '@chakra-ui/react'
 
 const PrivacyPolicy = () => {

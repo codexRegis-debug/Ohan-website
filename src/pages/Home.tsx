@@ -1,10 +1,5 @@
-/*Home Page*/
-/*
-* import {
-*   useState,
-*   useRef,
-* } from 'react';
-*/
+/* ========= Home Page ========= */
+
 import { NavLink } from 'react-router-dom';
 import { FaYoutube, FaInstagram, FaFacebook } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6';
@@ -15,7 +10,6 @@ import AnimeGrid from '@/animeanimations/AnimeGrid.jsx';
 import Effect from '@/animeanimations/Effect.jsx';
 import { MainBody } from '@/components/MainBody.tsx'
 import { TextField } from '@/components/MyChakra.tsx'
-import PayButton from '@/components/PayButton.tsx'
 import { chakra } from '@chakra-ui/react'
 import './Home.css';
 
@@ -491,7 +485,7 @@ const Home = () => {
               <NavLink style={{ textDecoration: 'none', color: 'white', cursor: 'pointer' }} to='/privacy-policy'>
                 <h3>Privacy Policy</h3>
               </NavLink>
-              <NavLink style={{ textDecoration: 'none', color: 'white', cursor: 'pointer'  }} to=''>
+              <NavLink style={{ textDecoration: 'none', color: 'white', cursor: 'pointer' }} to='/terms-of-service'>
                 <h3>Terms of Service</h3>
               </NavLink>
             </div>

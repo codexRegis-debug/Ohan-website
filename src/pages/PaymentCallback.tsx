@@ -25,7 +25,7 @@ const PaymentCallback = () => {
       const data = await res.json()
       if (data.status === 'success') {
         setStatus('success')
-        toaster.create({ title: 'Payment successful!', status: 'success' })
+        toaster.create({ title: 'Payment successful!',  })
         setTimeout(() => {
           navigate('/chat'),
           1500
