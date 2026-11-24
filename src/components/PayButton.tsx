@@ -10,7 +10,7 @@ const PayButton = ({ amount, label } : { amount: number, label: string }) => {
   const handlePay = async () => {
     setLoading(true)
     try {
-      const response = await fetch('api/payments/initialize', {
+      const response = await fetch('http://localhost:8000/api/payments/initialize', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

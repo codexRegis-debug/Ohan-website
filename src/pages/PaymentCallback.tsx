@@ -19,7 +19,7 @@ const PaymentCallback = () => {
     let tries = 0
     const poll = async () => {
       tries++
-      const res = await fetch(`/api/payment/${reference}`, {
+      const res = await fetch(`http://localhost:8000/api/payment/${reference}`, {
         headers: { Authorization: `Bearer ${token}` },
       })
       const data = await res.json()

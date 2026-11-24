@@ -32,6 +32,7 @@ const App = () => {
     return () => {
       clearTimeout(timer)
     }
+    
   }, [])
 
   return (
@@ -58,7 +59,6 @@ const App = () => {
                   <Route path="payment-callbakc" element={<PaymentCallback/>}/>
                   <Route path="privacy-policy" element={<PrivacyPolicy/>}/>
                   <Route path="terms-of-service" element={<TermsOfService/>}/>
-
                 </Routes>
               </Router>
             </div>
