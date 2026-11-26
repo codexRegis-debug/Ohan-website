@@ -34,7 +34,7 @@ const signInUser = async (
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        },
+      },
         body: JSON.stringify({
           username: credentials.username,
           useremail: credentials.useremail,
@@ -76,9 +76,7 @@ const SignIn = () => {
 
   // loading modal's state
   const [modalOpen, setModalOpen] = useState(false);
-
   const [modalStatus, setModalStatus] = useState<'loading'|'success'|'error'>('loading')
-
   const [modalMessage, setModalMessage] = useState('');
 
   const mutation = useMutation({

@@ -1,4 +1,4 @@
-/*Contact Page*/
+/* Contact Page */
 import NewAnime from '@/components/NewAnime.tsx';
 import Effect from '@/animeanimations/Effect.jsx';
 import { chakra } from '@chakra-ui/react'
@@ -13,7 +13,7 @@ const ContactUs = () => {
           paddingTop:'15rem',
           paddingBottom: '15rem',
         }}
-        bg= 'black.500' 
+        bg= 'black.500'
       >
         <Effect>
           <NewAnime

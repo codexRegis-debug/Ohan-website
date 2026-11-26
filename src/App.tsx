@@ -2,19 +2,19 @@
 
 import './App.css';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import  Navbar  from './components/Navbar.jsx';
+import  Navbar  from '@/components/Navbar.jsx';
 import ScrollToTop from '@/components/ScrollToTop.tsx'
-import Menu from './components/Menu.jsx';
+import Menu from '@/components/Menu.jsx';
 import { useState, useEffect, Dispatch, SetStateAction } from 'react';
-import Home from './pages/Home.jsx';
-import ContactUs from './pages/ContactUs.jsx';
-import AboutUs from './pages/AboutUs.jsx';
-import SignIn from './pages/SignIn.jsx';
-import LoginPage from './pages/LoginPage.tsx';
+import Home from '@/pages/Home.jsx';
+import ContactUs from '@/pages/ContactUs.jsx';
+import AboutUs from '@/pages/AboutUs.jsx';
+import SignIn from '@/pages/SignIn.jsx';
+import LoginPage from '@/pages/LoginPage.tsx';
 import PrivacyPolicy from '@/pages/PrivacyPolicy.tsx';
 import TermsOfService from '@/pages/TermsOfService.tsx';
-import { AppLoader } from './components/AppLoader.tsx';
-import { GridBackground } from './components/GridBackground.tsx';
+import { AppLoader } from '@/components/AppLoader.tsx';
+import { GridBackground } from '@/components/GridBackground.tsx';
 import { Box } from '@chakra-ui/react';
 import { AnimatePresence } from 'framer-motion';
 import PaymentCallback from '@/pages/PaymentCallback.tsx';
@@ -24,7 +24,6 @@ const App = () => {
   const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {
-
     const timer = setTimeout(() => {
       setIsLoading(false),
       5000
@@ -33,7 +32,6 @@ const App = () => {
     return () => {
       clearTimeout(timer)
     }
-
   }, [])
 
   return (

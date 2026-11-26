@@ -1,10 +1,11 @@
 /**/
-import { useEffect } from 'react';
+import React, { useEffect } from 'react';
 import { animate } from 'animejs';
 import { chakra } from '@chakra-ui/react'
 import './NewAnime.css';
 
 const NewAnime = ({
+  children,
   text,
   content,
   secondContent,
@@ -12,6 +13,7 @@ const NewAnime = ({
 } : {
   text: string,
   content: string,
+  children?: React.ReactNode,
   secondContent?: string,
   anotherSecondContent?: string
 }) => {
@@ -53,6 +55,7 @@ const NewAnime = ({
         </chakra.p>
       </chakra.div>
       <br/>
+      { children }
     </chakra.div>
   )
 }
