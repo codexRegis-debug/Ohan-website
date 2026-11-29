@@ -21,7 +21,6 @@ import {
   Heart,
   Compass,
   ArrowRight,
-  ArrowUpRight,
   Menu,
   Lightbulb,
   ShieldCheck,
@@ -67,7 +66,7 @@ const VALUES: Value[] = [
   {
     icon: Globe,
     title: 'Made for everyone',
-    desc: 'Accessibke, affordable, and made for anyone to learn',
+    desc: 'Accessible, affordable, and made for anyone to learn',
   },
 ]
 
