@@ -22,7 +22,12 @@ interface Props {
   onClose: () => void
 }
 
-export const LoadingModal = ({isOpen, status,  message, onClose}: Props) => {
+export const LoadingModal = ({
+  isOpen,
+  status,
+  message,
+  onClose, }: Props
+) => {
 
   const getConfig = () => {
     switch (status) {

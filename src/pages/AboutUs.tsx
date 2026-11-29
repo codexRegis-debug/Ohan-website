@@ -1,6 +1,5 @@
 /* About Us Page */
-import NewAnime from '@/components/NewAnime.tsx';
-import Effect from '@/animeanimations/Effect.jsx';
+
 import {
   Box,
   Button,
@@ -151,29 +150,20 @@ const ValueCard: FC<Value> = ({ icon: Icon, title, desc }) => {
 const AboutUs: FC = () => {
   return (
     <>
-      <div
-        style={{
-          alignItems:'center',
-          textAlign:'center',
-          paddingTop:'300px',
-          color:'white'
-        }}
-      >
-        <Effect>
-          <NewAnime
-            text='About Us'
-            content=' '
-          >
-            {/* --- */}
-          </NewAnime>
-        </Effect>
-      </div>
       <>
-        <Box bg='#4f46e5' minH='90vh' color='white'>
+        <Box
+          bg='#4f46e5'
+          justifyContent='center'
+          borderRadius="2xl"
+          minH='100vh'
+          px={{ base: 6, md: 7 }}
+          color='white'
+          margin='20px'
+        >
           {/* Header */}
           <Flex
             as='header'
-            maxW='20rem'
+            maxW='18rem'
             mx='auto'
             px={{ base: 4, md: 6 }}
             py='4'
@@ -187,8 +177,97 @@ const AboutUs: FC = () => {
           </Flex>
 
           {/* HERO - black card */}
-          <Box px={{ base: 3, md: 4 }} pb='6'>
+          <Box px={{ base: 4, md: 5 }} pb='6'>
+            <Box bg='black' color='#FDF6E9' borderRadius={{ base: '24px', md: '28px' }} maxW='1200px' mx='auto'>
+              <Container maxW='1100px' py={{ base: 10, md: 16 }} px={{ base: 6, md: 10 }}>
+                <Badge bg='whiteAlpha.100' color='#FDF6E9' borderRadius='full' px='3' py='1' fontSize='11px' fontWeight='600' letterSpacing='wide'>
+                  ABOUT OHAN
+                </Badge>
 
+                <Heading fontSize={{ base: '44px', md: '72px' }} lineHeight='0.95' fontWeight='800' letterSpacing='-1.5px' mt='6'>
+                  Bringing the world
+                  <br />
+                  <Text as='span' fontFamily='Georgia, serif' fontStyle='italic' fontWeight='400'>
+                    of Affiliate Marketing
+                  </Text>
+                  <br />
+                  to your doorstep
+                </Heading>
+
+               {/* STATS */}
+                <Container maxW='1100px' py={{ base: 10, md: 14 }} >
+                  <SimpleGrid columns={{ base: 2, md: 4 }} spacing='6'>
+                    {STATS.map((s) => {
+                      return  (
+                        <VStack key={s.label} align='start' spacing='1'>
+                          <Text fontSize={{ base: '32px', md: '40px' }} fontWeight='800' letterSpacing='-1px'>
+                            {s.value}
+                          </Text>
+                          <Text color='white.600' fontSize='14px'>{s.label}</Text>
+                        </VStack>
+                      )
+                    })}
+                  </SimpleGrid>
+
+                  {/* VALUES */}
+                  <Flex align='center' gap='2' mt='16'>
+                    <Compass size={22} />
+                    <Heading fontSize={{ base: '32px', md:'44px' }} fontWeight='800' letterSpacing='-1px'>
+                      What we stand for
+                    </Heading>
+                  </Flex>
+                  <SimpleGrid columns={{ base: 1, md: 2 }} spacing='4' mt='8'>
+                    {VALUES.map((v) => {
+                      return (
+                        <ValueCard key={v.title} {...v} />
+                      )
+                    })}
+                  </SimpleGrid>
+                </Container>
+                {/* STORY / MILESTONES */}
+                <Box px={{ base: 3, md: 6 }} pb='6'>
+                  <Box bg='black' color='#FDF6E9' borderRadius='28px' maxW='1200px' mx='auto'>
+                    <Container maxW='1100px' py={{ base: 10, md: 14 }} px={{ base: 6, md: 10 }}>
+                      <Heading>
+                        Our Story
+                      </Heading>
+                      <Text color='whiteAlpha.600' mt='3' maxW='640px'>
+                        From a small idea to a growing community.
+                      </Text>
+                      <Grid templateColumns={{ base: '1fr', md: 'repeat(3, 1fr)' }} gap='4' mt='8'>
+                        {MILESTONES.map((m) => {
+                          return (
+                            <GridItem key={m.year} bg='#141414' border='1px solid' borderColor='whiteAlpha.100' borderRadius='2xl' p='6'>
+                              <Text fontWeight='800' fontSize='13px' letterSpacing='wide' color='whiteAlpha.500'>
+                                {m.year}
+                              </Text>
+                              <Heading fontSize='22px' fontWeight='600' mt='3'>
+                                {m.title}
+                              </Heading>
+                              <Text color='whiteAlpha.600' mt='2' lineHeight='1.6'>
+                                {m.desc}
+                              </Text>
+                            </GridItem>
+                          )
+                        })}
+                      </Grid>
+                    </Container>
+
+                    {/* FINAL CTA */}
+                    <Box px={{ base: 3, md: 6 }} pb='6'>
+                      <Box ng='#111' color='#FDF6E9' borderRadius='28px' maxW='1200px' mx='auto' textAlign='center'>
+                        <Container maxW='800px' py={{ base: 12, md: 16 }}>
+                          <Target size={32} style={{ margin: '0 auto' }}/>
+                        </Container>
+                      </Box>
+                    </Box>
+                  </Box>
+                </Box>
+                <Text>
+
+                </Text>
+              </Container>
+            </Box>
           </Box>
         </Box>
       </>
