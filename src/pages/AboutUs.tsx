@@ -255,17 +255,31 @@ const AboutUs: FC = () => {
 
                     {/* FINAL CTA */}
                     <Box px={{ base: 3, md: 6 }} pb='6'>
-                      <Box ng='#111' color='#FDF6E9' borderRadius='28px' maxW='1200px' mx='auto' textAlign='center'>
+                      <Box bg='#111' color='#FDF6E9' borderRadius='28px' maxW='1200px' mx='auto' textAlign='center'>
                         <Container maxW='800px' py={{ base: 12, md: 16 }}>
                           <Target size={32} style={{ margin: '0 auto' }}/>
+                          <Heading fontSize={{ base: '32px', md: '48px' }} fontWeight='800' letterSpacing='-1px' mt='5' lineHeight='1.05'>
+                            Come on this learning and earning journey
+                          </Heading>
+                          <Text color='whiteApha.600' mt='4' fontSize='17px'>
+                            Join the thousands who chose clarity over complexity.
+                          </Text>
+                          <Button bg='#FDF6E9' color='#111' size='lg' borderRadius='full' px='8' mt='7' rightIcon={<ArrowRight size={18} />}>
+                            Get started with Ohan
+                          </Button>
                         </Container>
                       </Box>
                     </Box>
+
+                    {/* FOOTER */}
+                    <Flex maxW='1100px' mx='auto' px='6' py='8' justify='space-between' align='center' direction={{ base: 'column', md: 'row' }} gap='4' >
+                      <Logo />
+                      <Text color='whiteAlpha.500' fontSize='14px'>
+                        2026 Ohan. All rights reserved.
+                      </Text>
+                    </Flex>
                   </Box>
                 </Box>
-                <Text>
-
-                </Text>
               </Container>
             </Box>
           </Box>
