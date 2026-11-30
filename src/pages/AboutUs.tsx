@@ -263,9 +263,7 @@ const AboutUs: FC = () => {
                           <Text color='whiteApha.600' mt='4' fontSize='17px'>
                             Join the thousands who chose clarity over complexity.
                           </Text>
-                          <Button bg='#FDF6E9' color='#111' size='lg' borderRadius='full' px='3rem' mt='4rem' rightIcon={<ArrowRight size={18} />}>
-                            Get started with Ohan
-                          </Button>
+                          
                         </Container>
                       </Box>
                     </Box>
