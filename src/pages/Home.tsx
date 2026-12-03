@@ -10,7 +10,7 @@ import AnimeGrid from '@/animeanimations/AnimeGrid.jsx';
 import Effect from '@/animeanimations/Effect.jsx';
 import { MainBody } from '@/components/MainBody.tsx'
 import { TextField } from '@/components/MyChakra.tsx'
-import { chakra } from '@chakra-ui/react'
+import { chakra, Text } from '@chakra-ui/react'
 import './Home.css';
 
 const listItems = [
@@ -491,6 +491,16 @@ const Home = () => {
             </div>
             <br/>
           </div>
+          <br/>
+          <chakra.div
+            justifyContent='center'
+            px={{ base: 5, md: 4, lg: "10%" }}
+            style={{ textAlign: 'center' }}
+          >
+            <Text>
+              Made With ♥️ by codexRegis
+            </Text>
+          </chakra.div>
           <br/>
       </MainBody>
     </>
