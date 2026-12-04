@@ -1,6 +1,6 @@
 /* ========= Home Page ========= */
 
-import { NavLink } from 'react-router-dom';
+import { NavLink, Link } from 'react-router-dom';
 import { FaYoutube, FaInstagram, FaFacebook } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6';
 import { ArrowRight } from 'lucide-react';
@@ -477,9 +477,14 @@ const Home = () => {
               <NavLink style={{ color: 'white', cursor: 'pointer' }} to=''>
                 <FaYoutube size={28}/>
               </NavLink>
-              <NavLink style={{ color: 'white', cursor: 'pointer' }} to=''>
+              <Link
+                style={{ color: 'white', cursor: 'pointer' }}
+                to= 'https://facebook.com/profile.php?id=61596953710775'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
                 <FaFacebook size={28}/>
-              </NavLink>
+              </Link>
             </div>
             <div style={{ display: 'flex', marginTop: '100px', color: 'grey',  alignItems: 'center',gap: '16px', width: '100%'}}>
               <NavLink style={{ textDecoration: 'none', color: 'white', cursor: 'pointer' }} to='/privacy-policy'>
@@ -495,9 +500,11 @@ const Home = () => {
           <chakra.div
             justifyContent='center'
             px={{ base: 5, md: 4, lg: "10%" }}
-            style={{ textAlign: 'center' }}
+            style={{ textAlign: 'center', color: 'white' }}
           >
-            <Text>
+            <Text
+              color='whiteAlpha.1000'
+            >
               Made With ♥️ by codexRegis
             </Text>
           </chakra.div>
