@@ -32,11 +32,11 @@ export const GlowingHeader = ({
           style={{
             backgroundColor: '#271B3D',
             marginTop: '0.7rem',
-            maxWidth: '500px',
+            maxWidth: '30rem',
             width: '70%',
-            height: '80px',
+            height: '6.8rem',
             borderRadius: '14px',
-            padding: '0.5rem 1rem',
+            padding: '0.8rem 1rem',
           }}
         >
           <div className='text-one'>

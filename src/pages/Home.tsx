@@ -502,11 +502,7 @@ const Home = () => {
             px={{ base: 5, md: 4, lg: "10%" }}
             style={{ textAlign: 'center', color: 'white' }}
           >
-            <Text
-              color='whiteAlpha.1000'
-            >
-              Made With ♥️ by codexRegis
-            </Text>
+            {/*  */}
           </chakra.div>
           <br/>
       </MainBody>

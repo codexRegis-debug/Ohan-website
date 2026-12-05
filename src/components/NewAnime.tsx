@@ -29,13 +29,13 @@ const NewAnime = ({
   return (
     <chakra.div
       className='myBall'
-      style={{ color:'white' }}
+      style={{ color:'white', marginBottom: '2rem' }}
     >
       <chakra.div
-        w={{ base: "90%", md: "70%", lg: "500px" }}
+        w={{ base: "90%", md: "70%", lg: "50rem" }}
         h={{ base: "100%" }}
         className='ball'
-        style={{ alignItems:'center', borderRadius:'10px' }}
+        style={{ alignItems:'center', borderRadius:'10px', height: '13rem' }}
       >
         <chakra.h1
           style={{justifyItems:'left', margin:'20px', fontSize:'22px'}}>
