@@ -55,7 +55,7 @@ const App = () => {
                   <Route path="sign-in" element={<SignIn/>}/>
                   <Route path="log-in" element={<LoginPage/>}/>
                   <Route path="sign-up" element={<LoginPage/>}/>
-                  <Route path="payment-callbakc" element={<PaymentCallback/>}/>
+                  <Route path="payment-callback" element={<PaymentCallback/>}/>
                   <Route path="privacy-policy" element={<PrivacyPolicy/>}/>
                   <Route path="terms-of-service" element={<TermsOfService/>}/>
                 </Routes>

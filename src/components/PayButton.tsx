@@ -35,10 +35,12 @@ const PayButton = ({ amount, label } : { amount: number, label: string }) => {
   return (
     <>
       <Button
-        colorScheme='green'
+        bg='#4f46e5'
+        color='whiteAlpha.500'
         isLoading={loading}
+        borderRadius="2xl"
         onClick={handlePay}
-        w='full'
+        maxW='25rem'
       >
         {label} - #{amount.toLocaleString()}
       </Button>

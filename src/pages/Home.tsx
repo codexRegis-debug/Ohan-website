@@ -10,7 +10,8 @@ import AnimeGrid from '@/animeanimations/AnimeGrid.jsx';
 import Effect from '@/animeanimations/Effect.jsx';
 import { MainBody } from '@/components/MainBody.tsx'
 import { TextField } from '@/components/MyChakra.tsx'
-import { chakra, Text } from '@chakra-ui/react'
+import { chakra } from '@chakra-ui/react'
+import PayButton from '@/components/PayButton.tsx'
 import './Home.css';
 
 const listItems = [
@@ -67,6 +68,7 @@ const Home = () => {
           <h1>organically, from your </h1>
           <h1>phone.</h1>
           <br/>
+          <PayButton amount={10000} label="Upgrade to Premium for full access" />
         </div>
         <div style={{marginTop:'30px', textAlign:'center', fontSize:'24px'}}>
           <p style={{color: 'darkgrey'}}>Free training, real offers, a 160K+</p>
