@@ -26,15 +26,7 @@ const StepsText = () => {
     <>
       <Box bg='black' py={{ base: 6, md: 16 }} px={4}>
         <VStack spacing={{ base: 6, md: 6 }} maxW='800px' mx='auto' align='stretch'>
-          <Text
-            textAlign='center'
-            fontSize={{ base: '30px', md: '36px' }}
-            fontWeight='400'
-            color='whiteAlpha.500'
-            mb={2}
-          >
-            Three steps, no fluff.
-          </Text>
+
           {someTexts.map((someText) => {
             return (
               <Box
@@ -48,7 +40,7 @@ const StepsText = () => {
                   <Text
                     flexShrink={0}
                     w={{ base: '110px', md: '145px' }}
-                    fontSize={{ base: '22px', md: '26px' }}
+                    fontSize={{ base: '1.1rem', md: '2rem' }}
                     fontWeight='400'
                     lineHeight='1.3'
                     color='white'
