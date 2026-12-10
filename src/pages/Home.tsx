@@ -4,7 +4,7 @@ import { NavLink, Link } from 'react-router-dom';
 import { FaYoutube, FaInstagram, FaFacebook } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6';
 import { ArrowRight } from 'lucide-react';
-import NewAnime from '@/components/NewAnime.tsx';
+import Features from '@/components/Features.tsx'
 import AnimeRotate from '@/animeanimations/AnimeRotate.jsx';
 import AnimeGrid from '@/animeanimations/AnimeGrid.jsx';
 import Effect from '@/animeanimations/Effect.jsx';
@@ -13,21 +13,6 @@ import { TextField } from '@/components/MyChakra.tsx';
 import { chakra } from '@chakra-ui/react';
 import PayButton from '@/components/PayButton.tsx';
 import './Home.css';
-
-const listItems = [
-  {
-    text: 'Free affiliate marketing training',
-    content: 'Step-by-step guides, hook formulas, and content playbooks that teach you how to promote offers organically on TikTok, Instagram and Youtube'
-  },
-  {
-    text: 'Curated affiliate offers that pay',
-    content: 'Real brand patners (FaZe Clan, Pudgy Penguins, Blackout Bingo and more) paying real commissions per signup, install, or sale you drive'
-  },
-  {
-    text: 'A 160K+ affiliate community',
-    content: 'Daily live calls with vetted Mentors, a community that never sleeps, and people who actually share what is converting right now'
-  },
-]
 
 const textItems = [
   {line: '$100M+', words: 'Paid to Members'},
@@ -58,10 +43,10 @@ const Home = () => {
         <div
           className='header'
           style={{ margin: 'auto', marginTop: '1.5rem', paddingTop: '5px', alignItems: 'center', fontWeight: '100px', justifyItems: 'center', textAlign:'center', color:'white', fontSize:'9px', width: '300px', height: '30px', backgroundColor: 'gray', borderRadius: '20px'}}
-          >
-            <h1 style={{ marginTop: '-1%', fontSize: '0.9rem' }}> Watch - Join - Get paid </h1>
+        >
+          <h1 style={{ marginTop: '-1%', fontSize: '0.9rem' }}> Watch - Join - Get paid </h1>
         </div>
-            <br/>
+        <br/>
         <div className='topText' style={{marginTop:'30px', textAlign:'center', color:'white', fontSize:'24px'}}>
           <h1>Get paid to promote</h1>
           <h1 className='heading-color'>affiliate offers </h1>
@@ -168,26 +153,7 @@ const Home = () => {
           </div>
           <div style={{textAlign:'left', paddingTop:'300px', color:'white' }}>
             <Effect>
-              <NewAnime
-                text={listItems[0].text}
-                content={listItems[0].content}
-              />
-            </Effect>
-
-            <br/>
-            <Effect>
-              <NewAnime
-                text={listItems[1].text}
-                content={listItems[1].content}
-              />
-            </Effect>
-
-            <br/>
-            <Effect>
-              <NewAnime
-                text={listItems[2].text}
-                content={listItems[2].content}
-              />
+              <Features/>
             </Effect>
             <div
               className='affiliate'

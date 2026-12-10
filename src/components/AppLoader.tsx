@@ -35,13 +35,13 @@ export const AppLoader = () => {
             const waveIndex = gridOrder.indexOf(i)
             return (
               <MotionBox
-                key={i}
-                w={{ base: '14px', md: '18px' }}
-                h={{ base: '14px', md: '18px' }}
-                borderRadius='sm'
-                bg='whiteAlpha.100'
-                initial={{ opacity: 0.2, scale: 0.8 }}
-                animate={{
+                key = {i}
+                w = {{ base: '14px', md: '18px' }}
+                h = {{ base: '14px', md: '18px' }}
+                borderRadius = 'sm'
+                bg = 'whiteAlpha.100'
+                initial = {{ opacity: 0.2, scale: 0.8 }}
+                animate = {{
                   opacity: [0.2, 1, 0.2],
                   scale: [0.8, 1.15, 0.8],
                   backgroundColor: [
@@ -55,10 +55,10 @@ export const AppLoader = () => {
                     '0 0 0px rgba(99, 102, 241, 0)',
                   ],
                 }}
-                transition={{
+                transition = {{
                   duration: 1.6,
                   repeat: Infinity,
-                  delay: waveIndex * 0.08,
+                  delay: waveIndex * 0.12,
                   ease: 'easeInOut',
                 }}
               />

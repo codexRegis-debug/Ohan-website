@@ -26,8 +26,8 @@ export const LoadingModal = ({
   isOpen,
   status,
   message,
-  onClose, }: Props
-) => {
+  onClose,
+}: Props ) => {
 
   const getConfig = () => {
     switch (status) {
