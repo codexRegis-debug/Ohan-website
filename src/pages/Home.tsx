@@ -4,7 +4,8 @@ import { NavLink, Link } from 'react-router-dom';
 import { FaYoutube, FaInstagram, FaFacebook } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6';
 import { ArrowRight } from 'lucide-react';
-import Features from '@/components/Features.tsx'
+import Features from '@/components/Features.tsx';
+import StepsText from '@/components/StepsText.tsx';
 import AnimeRotate from '@/animeanimations/AnimeRotate.jsx';
 import AnimeGrid from '@/animeanimations/AnimeGrid.jsx';
 import Effect from '@/animeanimations/Effect.jsx';
@@ -19,21 +20,6 @@ const textItems = [
   {line: '160K+', words: 'Active Affiliates'},
   {line: '30+', words: 'Free Guides'},
   {line: '100%', words: 'Free Forever'},
-]
-
-const someText = [
-  {
-    text: 'Sign up free',
-    message: '60 seconds, no card. Get instant access to the training',
-  },
-  {
-    text: 'Pick an affiliate offer',
-    message: 'Choose from curated offers that are actually converting right now',
-  },
-  {
-    text: 'Post organically & earn commissions',
-    message: 'Use our playbooks to post on TikTok, IG or youtube. Get paid for every conversion',
-  },
 ]
 
 const Home = () => {
@@ -200,26 +186,7 @@ const Home = () => {
               </Effect>
             </div>
             <Effect>
-              <AnimeGrid
-                text={someText[0].text}
-                message={someText[0].message}
-              />
-            </Effect>
-            <br/>
-
-            <Effect>
-              <AnimeGrid
-                text={someText[1].text}
-                message={someText[1].message}
-              />
-            </Effect>
-            <br/>
-
-            <Effect>
-              <AnimeGrid
-                text={someText[2].text}
-                message={someText[2].message}
-              />
+              <StepsText/>
             </Effect>
 
             <br/>
