@@ -36,7 +36,7 @@ const PayButton = ({ amount, label } : { amount: number, label: string }) => {
     <>
       <Button
         bg='#4f46e5'
-        color='whiteAlpha.500'
+        color='whiteAlpha.800'
         isLoading={loading}
         borderRadius="2xl"
         onClick={handlePay}
