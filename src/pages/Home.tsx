@@ -269,7 +269,7 @@ const Home = () => {
               <p className='p-text'> Real results from real members. 8,500+</p>
               <p className='p1-text'>members have shared their earnings.</p>
 
-              <div
+              <chakra.div
                 className='some-text'
                 onClick={null}
                 style={{
@@ -284,9 +284,11 @@ const Home = () => {
                   backgroundColor: 'grey',
                   cursor: 'pointer',
                 }}
+                px={{ base: '0.2rem', md: '0.2rem' }}
+                maxW='17rem'
               >
                 Expand all stories
-              </div>
+              </chakra.div>
           </div>
               <Effect>
                 <div
