@@ -42,7 +42,7 @@ const PayButton = ({ amount, label } : { amount: number, label: string }) => {
         onClick={handlePay}
         maxW='25rem'
       >
-        {label} - #{amount.toLocaleString()}
+        {label} - ₦{amount.toLocaleString()}
       </Button>
     </>
   )

@@ -21,12 +21,12 @@ export const GridBackground = () => {
         bg='black'
         overflow='hidden'
         pointerEvents='none'
-        opacity={0.98}
+        opacity={0.70}
       >
         <Box
           position='absolute'
           inset={0}
-          bg='radial-gradient(circle at center, transparent 20%, black 80%)'
+          bg='radial-gradient(circle at center, transparent 10%, black 80%)'
           zIndex={1}
         />
         <Box
@@ -37,18 +37,17 @@ export const GridBackground = () => {
           display='grid'
           gridTemplateColumns='repeat(4, 1fr)'
           gap='20px'
-          opacity={0.9}
+          opacity={0.7}
         >
           {Array.from({ length: 16 }).map((_, i) => {
             const waveIndex = gridOrder.indexOf(i)
-
             return (
               <MotionBox
                 key={i}
                 w='28px'
                 h='28px'
                 borderRadius='md'
-                bg='witeAlpha.50'
+                bg='whiteAlpha.50'
                 animate={{
                   opacity: [0.05, 0.25, 0.05],
                   scale: [0.9, 1.1, 0.9],

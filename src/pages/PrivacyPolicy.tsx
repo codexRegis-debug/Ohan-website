@@ -13,7 +13,7 @@ const PrivacyPolicy = () => {
   return (
     <>
       <Container maxW='3xl' py={{ base: 8, md: 16 }}>
-        <VStack align='start' gap={6}>
+        <VStack align='start' gap={6} color='whiteAlpha.500'>
           <Box>
             <Heading size='2xl'>
               Privacy Policy

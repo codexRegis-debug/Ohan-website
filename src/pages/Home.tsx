@@ -284,6 +284,7 @@ const Home = () => {
                   backgroundColor: 'grey',
                   cursor: 'pointer',
                 }}
+                fontSize='1rem'
                 px={{ base: '0.2rem', md: '0.2rem' }}
                 maxW='17rem'
               >

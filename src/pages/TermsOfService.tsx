@@ -12,7 +12,7 @@ const TermsOfService = () => {
   return (
   <>
     <Container maxW='3xl' py={{ base: 8, md: 16 }}>
-      <VStack align='start' gap={3}>
+      <VStack align='start' gap={3} color='whiteAlpha.500'>
         <Box>
           <Heading>
             <Text color='fg.muted' mt={2}>
